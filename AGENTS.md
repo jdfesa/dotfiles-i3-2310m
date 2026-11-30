@@ -42,6 +42,8 @@
   interfaz, las operaciones y la instalación/autorización cuando tengan ciclos
   de cambio distintos. Reutilizar una única fuente para cada inventario y
   documentar en la guía del componente cómo ampliarlo y comprobar sus fallos.
+  Dejar las rutas y opciones específicas del equipo en el adaptador, no en
+  la lógica que pueda probarse o reutilizarse sin ese entorno.
   Aplicar este criterio al crear o modificar herramientas; evitar capas,
   dependencias y fragmentación sin una necesidad concreta. Las ampliaciones
   conservan los límites de recursos y privilegios del componente.
@@ -265,6 +267,11 @@ Validar las afirmaciones de rendimiento con medidas representativas en la portá
   reiniciar i3 preservando ventanas si hace falta.
 - Helium es el navegador predeterminado. Super+Shift+B y Super+Shift+Enter lo
   abren directamente, sin resolver el navegador por XDG al pulsar el atajo.
+- **Play YouTube Link** abre por Rofi un enlace público pegado explícitamente
+  en mpv. **Audio Only** es la primera opción y conserva la ventana de control;
+  **Video** usa H.264/VA-API para la gráfica de la portátil. Sin cookies,
+  cambios en Helium, reproducción al arrancar ni servicios propios.
+  Operación y recuperación en docs/youtube-player.md.
 - GTK3 usa la variante oscura de Adwaita por defecto en la cuenta para aplicaciones
   y selectores que respetan sus ajustes, sin gestor de temas residente.
   Open File/Open Folder de VS Code pertenecen a su selector GTK3, no a Thunar.

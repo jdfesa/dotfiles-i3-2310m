@@ -32,6 +32,10 @@ Un parser o paquete instalado no demuestra que una aplicación abra correctament
 Avisos de portales/notificaciones ausentes no justifican instalar un escritorio
 si la funcionalidad necesaria ya opera.
 
+**Play YouTube Link** ofrece reproducción bajo demanda de un enlace en una
+ventana mpv. Instalación y controles en
+[Background YouTube player](youtube-player.md).
+
 ## GTK3 dark theme
 
 Los diálogos nativos **Open File** y **Open Folder** de VS Code son selectores

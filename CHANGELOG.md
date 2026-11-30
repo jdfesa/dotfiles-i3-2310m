@@ -3,6 +3,16 @@
 Cambios técnicos de la configuración. El estado vigente está en las guías y
 las versiones en [Dependencies and versions](docs/dependencies.md).
 
+## 2026-11-30
+
+### Background YouTube player
+
+- Añadida la entrada **Play YouTube Link** de Rofi para reproducir un enlace
+  público en mpv con modo **Audio Only** o **Video** (H.264/VA-API), en una
+  ventana normal y sin servicios ni cambios en el navegador.
+- Separadas la validación y la construcción de argumentos de mpv de la
+  interfaz Rofi y las opciones de la portátil, sin cambiar el flujo.
+
 ## 2026-11-20
 
 ### Wi-Fi startup radio

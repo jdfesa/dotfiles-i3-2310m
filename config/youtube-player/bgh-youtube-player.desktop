@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Play YouTube Link
+Comment=Play a YouTube video or only its audio
+Exec=/home/jd/dotfiles-i3-2310m/scripts/play-youtube-link.py
+Icon=multimedia-player
+Terminal=false
+Categories=AudioVideo;Player;
+Keywords=YouTube;Music;Audio;Video;mpv;
