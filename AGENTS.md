@@ -42,6 +42,8 @@
   interfaz, las operaciones y la instalación/autorización cuando tengan ciclos
   de cambio distintos. Reutilizar una única fuente para cada inventario y
   documentar en la guía del componente cómo ampliarlo y comprobar sus fallos.
+  Dejar las rutas y opciones específicas del equipo en el adaptador, no en
+  la lógica que pueda probarse o reutilizarse sin ese entorno.
   Aplicar este criterio al crear o modificar herramientas; evitar capas,
   dependencias y fragmentación sin una necesidad concreta. Las ampliaciones
   conservan los límites de recursos y privilegios del componente.

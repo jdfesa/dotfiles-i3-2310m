@@ -33,6 +33,7 @@ Mapa legible; la misma lista para verificaciones está en `manifest.json`, con f
 | `config/helium.list` | `/etc/apt/sources.list.d/helium.list` | `644` | `system-copy` |
 | `scripts/launch-helium.sh` | `/home/jd/.local/bin/helium` | `755` | `symlink` |
 | `scripts/play-youtube-link.py` | `/home/jd/dotfiles-i3-2310m/scripts/play-youtube-link.py` | `755` | `in-place` |
+| `scripts/youtube-playback.py` | `/home/jd/dotfiles-i3-2310m/scripts/youtube-playback.py` | `644` | `in-place` |
 | `config/youtube-player/runtime-sha256.txt` | `/home/jd/dotfiles-i3-2310m/config/youtube-player/runtime-sha256.txt` | `644` | `in-place` |
 | `config/youtube-player/bgh-youtube-player.desktop` | `/home/jd/.local/share/applications/bgh-youtube-player.desktop` | `644` | `symlink` |
 | `config/kitty.conf` | `/home/jd/.config/kitty/kitty.conf` | `644` | `symlink` |

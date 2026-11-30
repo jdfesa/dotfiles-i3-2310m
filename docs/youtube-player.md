@@ -112,6 +112,26 @@ volumen cómodo. Verificar que **Audio Only** conserva una ventana y que
 **Video**, **i** permite inspeccionar el códec y el decodificador; si
 falta sonido, consultar [USB audio](audio-setup.md).
 
+## Porting and maintenance
+
+- [`youtube-playback.py`](../scripts/youtube-playback.py) valida el enlace con
+  `video_id_from_url` y arma el argumento canónico y el resto de `argv` con
+  `mpv_command`. No abre ventanas, accede al disco ni crea procesos. Las rutas
+  de binarios y las opciones de plataforma se reciben del adaptador, no del
+  texto pegado.
+- [`play-youtube-link.py`](../scripts/play-youtube-link.py) es el adaptador
+  de esta portátil: Rofi, rutas instaladas, opciones X11/ALSA/VA-API y
+  controles de la ventana. Carga el módulo sólo al aceptar un enlace y se
+  reemplaza por mpv al reproducir. No añade requisitos al arranque ni deja
+  un proceso Python junto al reproductor.
+
+Para usar otra interfaz o plataforma, conservar la validación y construir un
+adaptador con las rutas y opciones adecuadas para su reproductor. Mantener
+ambos archivos juntos y probar por separado el módulo sin escritorio y el
+adaptador de destino; esta separación no implica que otros entornos estén
+comprobados. Para cambiar los formatos compartidos, ajustar el módulo y sus
+pruebas, no duplicar los selectores en cada interfaz.
+
 ## Recovery
 
 Cerrar la ventana de mpv. Revertir sólo el enlace con
