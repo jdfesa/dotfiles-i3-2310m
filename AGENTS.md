@@ -265,6 +265,11 @@ Validar las afirmaciones de rendimiento con medidas representativas en la portá
   reiniciar i3 preservando ventanas si hace falta.
 - Helium es el navegador predeterminado. Super+Shift+B y Super+Shift+Enter lo
   abren directamente, sin resolver el navegador por XDG al pulsar el atajo.
+- **Play YouTube Link** abre por Rofi un enlace público pegado explícitamente
+  en mpv. **Audio Only** es la primera opción y conserva la ventana de control;
+  **Video** usa H.264/VA-API para la gráfica de la portátil. Sin cookies,
+  cambios en Helium, reproducción al arrancar ni servicios propios.
+  Operación y recuperación en docs/youtube-player.md.
 - GTK3 usa la variante oscura de Adwaita por defecto en la cuenta para aplicaciones
   y selectores que respetan sus ajustes, sin gestor de temas residente.
   Open File/Open Folder de VS Code pertenecen a su selector GTK3, no a Thunar.

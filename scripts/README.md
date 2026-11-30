@@ -13,6 +13,7 @@ El auxiliar privilegiado de radio se instala como archivo regular root en
 |---|---|
 | `scripts/codex-launch.py` | Ejecuta el standalone oficial; recupera sólo su alias de socket obsoleto bajo lock; bajo demanda |
 | `scripts/launch-helium.sh` | Entrada `~/.local/bin/helium`: aplica `Adwaita:dark` a los selectores GTK del navegador y ejecuta el lanzador oficial; bajo demanda, [Native file chooser](../docs/apps-setup.md#native-file-chooser) |
+| `scripts/play-youtube-link.py` | Pide un enlace público y el modo en Rofi, luego ejecuta mpv sin proceso auxiliar residente; [Background YouTube player](../docs/youtube-player.md) |
 | `scripts/laravel-services.py` | Panel GTK3 bajo demanda para Apache/PHP y MariaDB: controles por polkit en la sesión local, logs/configuración de lectura y estados por eventos; [Local Web Stack](../docs/laravel-setup.md) |
 | `scripts/web-stack-control.py` | Operaciones fijas de servicios, configuración, logs y sockets; módulo sin GTK |
 | `scripts/web-stack-window.py` | Ventana GTK3 de Local Web Stack; callbacks, actividad acotada en memoria y procesos asíncronos; importada solo al abrir el panel |
